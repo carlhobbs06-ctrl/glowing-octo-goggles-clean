@@ -49,30 +49,37 @@
     <div class="sochima" id="craps">
         <h1 id="craps-tittle">Craps Casino Game</h1>
         <div id="craps-container">
-            <div class="craps-registration">
-                Enter Username To Begin
-            </div>
+            <div id="craps-registration">
+                <div>
+                    Enter Username To Begin
+                </div>
              <div>
-                <input class="registration-input">
+                <input class="registration-input"  id="craps-username-input">
              </div>
-                <div class="registration-continue" onclick="registerCrapsPlayer()" id="craps-username-input">
+                <div class="registration-continue" onclick="registerCrapsPlayer()">
                     Continue
                 </div>
+            </div>
+             <div id="craps-main-section">
+            MAIN SECTION HERE
+         </div>
         </div>
+        
     </div>
     
 
-
+        <script src="../craps-game/craps-game.js"></script>
     <script>
         
         function opennextpage() {
             alert("welcom! you clicked the button");
             window.open("Dream come true.html")
         }
+        function makeDreamComeTrue () {
+            document.body.style.background ='https://mylivewallpapers.com/wp-content/uploads/Nature/PREVIEW-Fantasy-Mountain-Valley.mp4';
+            document.getElementsById("title").style.visibility = "hidden";
+        }
 
-            function registerCrapsPlayer() {
-              let crapsusername = document.getElementById("craps-username-input").value
-            }
     </script>
 </body>
 </html>

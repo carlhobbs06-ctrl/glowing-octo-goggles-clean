@@ -21,7 +21,7 @@
     
     
 }
-.craps-registration{
+#craps-registration{
     text-align: center;
     margin-top: 25px;
     
@@ -48,4 +48,7 @@
 .registration-continue:hover{
     cursor: pointer;
     font-weight: bold;
+}
+#craps-main-section {
+    display: none;
 }
